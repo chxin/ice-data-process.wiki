@@ -1,0 +1,22 @@
+该文档介绍如何使用git及如何向 ice-data-process 贡献代码。
+* git用法
+** git安装及初始化
+- windows系统用户，在 https://git-scm.com/ 下载git安装包并按照提示进行安装。
+- 安装成功后，在目标文件夹，鼠标右键会出现 git bash，启动 git 命令行工具。
+- 配置git用户：
+  git config --global user.name chxin
+  git config --global user.email chengxinhust@163.com
+** 贡献代码
+- 下载远程仓库到本地： git clone https://github.com/chxin/ice-data-process.git
+- 修改代码之后缓存： git add .
+- 添加提交信息： git commit -m 'Add Feature: add *** function'
+- 提交代码： git push origin master
+** 分支管理
+修改和提交代码都应在自己分支进行，相关操作如下：
+- 新建分支： git checkout -b chxin-branch
+- 修改和添加缓存与上面提到的一致
+- 提交分支： git push origin chxin-branch:chxin-branch
+* 贡献代码约定
+- 不要直接提交到 master 分支，在自己分支中开发
+- 尽量不改变现有文件架构
+- commit 信息需遵守 https://zhuanlan.zhihu.com/p/182553920?utm_source=wechat_session
