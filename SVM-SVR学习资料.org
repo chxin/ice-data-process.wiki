@@ -1,6 +1,5 @@
 * 视频
-
-https://www.bilibili.com/video/BV12W411q7Se?p=6
+[[https://www.bilibili.com/video/BV1Hx411M7Qw?p=6][Matlab神经网络学习入门]]
 
 [[https://www.bilibili.com/video/BV1dJ411B7gh?p=6][浙江大学-研究生机器学习课程-]]
 
