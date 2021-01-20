@@ -1,5 +1,7 @@
 该文档介绍如何使用git及如何向 ice-data-process 贡献代码。
 * git用法
+** git常用指令汇总
+[[https://gitee.com/liaoxuefeng/learn-java/raw/master/teach/git-cheatsheet.pdf][GIT CHEAT SHEET]]
 ** git安装及初始化
 - windows系统用户，在 https://git-scm.com/ 下载git安装包并按照提示进行安装。
 - 安装成功后，在目标文件夹，鼠标右键会出现 git bash，启动 git 命令行工具。
@@ -16,9 +18,11 @@
 - 新建分支： git checkout -b chxin-branch
 - 修改和添加缓存与上面提到的一致
 - 提交分支： git push origin chxin-branch:chxin-branch
+** Pull Request
+- 当新代码添加并测试完成，在github新建一个Pull Request
+- 设置 PR 合并到master
+- 至少添加 1 位 reviewer
 * 贡献代码约定
 - 不要直接提交到 master 分支，在自己分支中开发
 - 尽量不改变现有文件架构
-- commit 信息需遵守 https://zhuanlan.zhihu.com/p/182553920?utm_source=wechat_session
-** git常用指令汇总
-https://gitee.com/liaoxuefeng/learn-java/raw/master/teach/git-cheatsheet.pdf
+- commit 信息需遵守 [[https://zhuanlan.zhihu.com/p/182553920?utm_source=wechat_session][规范你的Git commit]]
