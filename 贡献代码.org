@@ -20,3 +20,5 @@
 - 不要直接提交到 master 分支，在自己分支中开发
 - 尽量不改变现有文件架构
 - commit 信息需遵守 https://zhuanlan.zhihu.com/p/182553920?utm_source=wechat_session
+**git常用指令汇总
+https://gitee.com/liaoxuefeng/learn-java/raw/master/teach/git-cheatsheet.pdf
